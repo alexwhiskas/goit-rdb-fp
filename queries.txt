@@ -1,0 +1,13 @@
+# 1 Завантажте дані
+
+CREATE SCHEMA IF NOT EXISTS pandemic;
+USE pandemic;
+
+SELECT *
+FROM infectious_cases
+LIMIT 10;
+
+
+# 2. Нормалізуйте таблицю infectious_cases до 3ї нормальної форми. Збережіть у цій же схемі дві таблиці з нормалізованими даними.
+
+SELECT COUNT(*) FROM infectious_cases
